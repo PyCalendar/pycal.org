@@ -437,6 +437,12 @@ main {
   border-color: #a7f3d0;
 }
 
+.badge--beta {
+  background: #f5f3ff;
+  color: #5b21b6;
+  border-color: #ddd6fe;
+}
+
 .badge--poc {
   background: #fffbeb;
   color: #92400e;
