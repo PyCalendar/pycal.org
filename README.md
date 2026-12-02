@@ -13,7 +13,7 @@ Source for [pycal.org](https://pycal.org) — the Python Calendaring Ecosystem w
 make dev
 ```
 
-This installs [Bundler](https://bundler.io/) if it is missing, the gems into `vendor/bundle/`, and the pre-commit hooks.
+This installs [Bundler](https://bundler.io/) if it's missing, the gems into `vendor/bundle/`, and the pre-commit hooks.
 
 ## Local development
 
@@ -22,7 +22,9 @@ make livehtml
 ```
 
 Open <http://localhost:4000>. The page reloads when you save a change.
-Run `make help` for the other targets.
+
+Get help for all targets.
+
 
 ## Deployment
 
