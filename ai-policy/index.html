@@ -1,44 +1,68 @@
 ---
 layout: page
 title: AI policy
-hero_sub: Our policy on the use of artificial intelligence (AI)
-description: "Sets expectations of how the Python Calendaring Ecosystem team handles AI-assisted contributions across its packages, detailing responsible use, disclosure requirements, and enforcement."
+hero_sub: Our policy on the use of generative artificial intelligence (AI)
+description: "How the Python Calendaring Ecosystem handles generative AI in contributions to its packages: read-only use only, disclosure, and enforcement, based on NLnet's generative AI policy version 2.0."
 ---
 
 <section class="section">
   <div class="container">
     <div class="prose">
 
-      <p>We want to protect the joy, goodwill, and volunteer time of the maintainers and contributors of the Python Calendaring Ecosystem (PCE). As such, we take a strong stance against artificial intelligence (AI) abuse.</p>
-      <p>Contributors to PCE must follow PCE's AI policy as described in this section and its subsections.</p>
+      <p>We want to protect the joy, goodwill, and volunteer time of the maintainers and contributors of the Python Calendaring Ecosystem (PCE). Reviewers want to work with people, not with generated output.</p>
+      <p>This policy is based on <a href="https://nlnet.nl/foundation/policies/generativeAI/2.0/" target="_blank" rel="noopener">NLnet's policy on the use of generative AI, version 2.0</a>. It's the default for every PCE package. A package may adapt or override it.</p>
+      <p>Generative artificial intelligence (GenAI) includes large language models, code assistants, and image or diffusion models. Other automation—including linters, formatters, code generators that follow a fixed specification, or fuzz testing—is excluded from this policy and is welcome.</p>
 
-      {% include heading.html title="Responsible AI use" %}
-      <p>You may responsibly use AI as a tool to draft a pull request. That means you must comply with pull request requirements as defined by each project and follow PCE's <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a>.</p>
-      <p>If you use AI in your work:</p>
+      {% include heading.html title="Read-only use" %}
+      <p>You may use GenAI only in a read-only way. It can look at your work and tell you what it finds, but everything you submit must be written by you.</p>
+      <p>For example, you may ask GenAI to:</p>
       <ul>
-        <li>You must take responsibility for the output, including reviewing and validating the output for accuracy and ensuring it resolves an issue.</li>
-        <li>You must check the AI's terms of use, and ensure that outputs are not reconstructed from copyrighted sources.</li>
-        <li>You are expected to understand and be able to explain design and code decisions.</li>
-        <li>In your git commit messages, you must specify both (1) which AI model and version you used, and (2) how you used it, by either including the prompts and interactions you used or summarizing them.</li>
-        <li>You must disclose that you used AI in your change log entry.</li>
-        <li>You shall be held accountable for your AI-generated content.</li>
+        <li>review your code or architecture, and point out bugs, security issues, or portability problems</li>
+        <li>explain existing code, a standard such as an RFC, or a general technical concept</li>
+        <li>look up information, as you would with a search engine</li>
+        <li>point out errors in a documentation draft you wrote</li>
+        <li>suggest tests that might be missing</li>
+        <li>run the tests and checks, and tell you what fails and why, without changing any files</li>
+      </ul>
+      <p>You then make every fix and write every test yourself. Build a working solution before you have it reviewed.</p>
+
+      {% include heading.html title="What you may not use GenAI for" id="not-allowed" %}
+      <p>You may not use GenAI to produce anything you contribute, including:</p>
+      <ul>
+        <li>code, tests, and test data such as example calendar files</li>
+        <li>documentation, docstrings, and change log entries</li>
+        <li>designs, diagrams, and images</li>
+        <li>pull request descriptions, issues, security reports, comments, and commit messages</li>
+        <li>translations of your own text, beyond plain word-for-word machine translation</li>
+        <li>a dependency or separate package that you generated, to bring its code into a PCE package indirectly</li>
+      </ul>
+      <p>You may use GenAI to find a security issue, but write the report yourself.</p>
+      <p>Don't use GenAI as a coding partner</p>
+      <p>Don't contribute through an account that is run by an AI agent.</p>
+
+      {% include heading.html title="Disclosure" %}
+      <p>If you used GenAI in any way while working on a contribution, disclose it in two places:</p>
+      <ul>
+        <li>In each commit, as a trailer at the end of the commit message, stating the tool, the model and its version, and what you used it for. For example: <code>GenAI: Example Assistant 2.1, reviewed the parser changes for edge cases</code>. One automation tool for this purpose is <a href="https://github.com/PyCalendar/ai-prompt-auto-commit" target="_blank" rel="noopener">ai-prompt-auto-commit</a>.</li>
+        <li>In the pull request description, in your own words.</li>
+      </ul>
+      <p>The commit trailer keeps the record in the project's history, where it stays available without a GitHub account.</p>
+
+      {% include heading.html title="Your responsibility" %}
+      <ul>
+        <li>You must understand every change you submit, and be able to explain your design and code decisions.</li>
+        <li>You must make sure your contribution contains no material copied from sources you have no right to use.</li>
+        <li>You must follow the requirements for pull requests of the package you contribute to, and PCE's <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a>.</li>
+        <li>You must respond to feedback on your contribution yourself.</li>
       </ul>
 
-      {% include heading.html title="AI abuse" %}
-      <p>You may not abuse AI to generate a pull request that is disruptive to the PCE community or does not adhere to <a href="#responsible-ai-use">responsible AI use</a> described in the previous section.
-        Examples of such abuse and irresponsible use include the following actions.</p>
-      <ul>
-        <li>You claim no responsibility for the output of AI generated content.</li>
-        <li>Your pull request demonstrates no understanding or thought whatsoever to solve an issue.</li>
-        <li>Your pull request plagiarizes copyrighted or other material to which you have no legal claim.</li>
-        <li>You ignore or don't respond to feedback.</li>
-        <li>The GitHub account is itself an AI agent.</li>
-      </ul>
+      {% include heading.html title="Enforcement" %}
+      <p>Maintainers don't review contributions that break this policy, including undisclosed use of GenAI. They may close such contributions without giving feedback. If your pull request is closed, you may open a new one that follows this policy.</p>
+      <p>Maintainers may also suspend, ban, or report users, as described in PCE's <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a>.</p>
+      <p>To report a suspected violation, email <a href="mailto:team@pycal.org">team@pycal.org</a>.</p>
 
-      {% include heading.html title="Report suspected violations" id="report-violations" %}
-      <p>To report a suspected violation of this AI policy, see the <a href="{{ '/code-of-conduct#reporting-an-issue' | relative_url }}">Reporting an Issue</a> section in the Code of Conduct.
-        The maintainers may close pull requests without providing feedback that they deem to be spam, AI slop, or abuse.
-        The maintainers may also take further action, including suspend, ban, or report GitHub users, as described in PCE's <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a>.</p>
+      {% include heading.html title="Effective date" id="effective-date" %}
+      <p>This AI policy is effective December 1, 2026.</p>
 
     </div>
   </div>
