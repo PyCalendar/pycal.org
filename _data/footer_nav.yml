@@ -10,7 +10,7 @@ social:
     url: https://linkedin.com/company/pycal/
     icon: linkedin
   - label: PyPI
-    url: https://pypi.org/search/?q=icalendar
+    url: https://pypi.org/org/PyCalendar/
     icon: pypi
 
 columns:

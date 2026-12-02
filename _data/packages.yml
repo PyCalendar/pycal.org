@@ -70,12 +70,21 @@
     - cli
 
 - name: calendaring-jmap
-  url: https://github.com/pycalendar/calendaring-jmap
-  badge: planned
-  badge_label: Planned
-  description: "JMAP calendar support as a standalone package, including scheduling, free/busy, attachments, and push notifications. Currently part of python-caldav, being extracted here."
+  url: https://github.com/PyCalendar/calendaring-jmap
+  badge: stable
+  badge_label: Stable
+  description: "JMAP calendar client. Calendars, scheduling, free/busy, attachments, push notifications, and contacts. Sync and async."
   categories:
     - client-server
+    - lib
+
+- name: calendaring-sync
+  url: https://github.com/PyCalendar/calendaring-sync
+  badge: beta
+  badge_label: Beta
+  description: "Sync state for calendar apps. Fetch only what changed, keep local edits until they're sent, and catch conflicts instead of losing a change. Sync and async."
+  categories:
+    - lib
 
 - name: calendaring-client
   url: https://github.com/pycalendar/calendaring-client
