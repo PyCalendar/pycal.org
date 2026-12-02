@@ -73,13 +73,13 @@
   url: https://calendaring-jmap.readthedocs.io/
   badge: stable
   badge_label: Stable
-  description: "Calendar operations over JMAP (RFC 8620, JMAP core) and the JMAP Calendars draft, with synchronous and asynchronous clients."
+  description: "JMAP calendar client. Calendars, scheduling, free/busy, attachments, push notifications, and contacts. Sync and async."
   categories:
     - client-server
     - lib
 
 - name: calendaring-sync
-  url: https://github.com/PyCalendar/calendaring-sync
+  url: https://calendaring-sync.readthedocs.io/
   badge: beta
   badge_label: Beta
   description: "Sync state for calendar apps. Fetch only what changed, keep local edits until they're sent, and catch conflicts instead of losing a change. Sync and async."
@@ -150,14 +150,6 @@
     - featured
     - user
 
-- name: calendaring-sync
-  url: https://calendaring-sync.readthedocs.io/
-  badge: poc
-  badge_label: Unreleased
-  description: "Keeps the state a calendar sync needs between runs: sync tokens, object versions, and the last synced copy. Reports what changed on each side and where changes conflict."
-  categories:
-    - lib
-
 - name: calendaring-config
   url: https://github.com/pycalendar/calendaring-config
   badge: poc
@@ -168,7 +160,7 @@
 
 - name: icalendar-compatibility
   url: https://icalendar-compatibility.readthedocs.io/
-  badge: poc
+  badge: beta
   badge_label: Beta
   description: "Reads event information such as location and description from .ics files the way their creators meant it, smoothing over how differently calendar apps write RFC 5545."
   categories:
@@ -200,7 +192,7 @@
 
 - name: ai-prompt-auto-commit
   url: https://github.com/pycalendar/ai-prompt-auto-commit
-  badge: poc
+  badge: beta
   badge_label: Beta
   description: "pre-commit hook that records the prompts you send to Claude Code or Codex and appends them to your commit messages, so the history shows the AI assistance behind each change."
   categories:

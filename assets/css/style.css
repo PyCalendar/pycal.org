@@ -443,6 +443,12 @@ main {
   border-color: #ddd6fe;
 }
 
+.badge--alpha {
+  background: #ecfeff;
+  color: #155e75;
+  border-color: #a5f3fc;
+}
+
 .badge--poc {
   background: #fffbeb;
   color: #92400e;

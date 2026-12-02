@@ -4,7 +4,7 @@ Source for [pycal.org](https://pycal.org) — the Python Calendaring Ecosystem w
 
 ## Prerequisites
 
-- [Ruby](https://www.ruby-lang.org/en/documentation/installation/) 3.3+ with its development headers (`ruby-dev` on Debian and Ubuntu)
+- [Ruby](https://www.ruby-lang.org/en/documentation/installation/) 3.4+ with its development headers (`ruby-dev` on Debian and Ubuntu)
 - [pre-commit](https://pre-commit.com/)
 
 ## Setup
@@ -23,8 +23,19 @@ make livehtml
 
 Open <http://localhost:4000>. The page reloads when you save a change.
 
-Get help for all targets.
+To list all targets:
 
+```sh
+make help
+```
+
+On Windows, outside Git Bash, `make help` and `make dev` don't work, so run the commands directly:
+
+```sh
+bundle install
+pre-commit install
+bundle exec jekyll serve --livereload
+```
 
 ## Deployment
 
