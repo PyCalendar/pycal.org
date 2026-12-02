@@ -40,3 +40,5 @@ bundle exec jekyll serve --livereload
 ## Deployment
 
 Pushes to `main` are automatically built and deployed to GitHub Pages.
+
+Read the Docs builds a preview of every pull request. A comment which contains a link to it will be added to the pull request. See `.readthedocs.yaml` for configuration.
