@@ -9,8 +9,9 @@ build:
     ruby: "3.4"
   commands:
     - bundle install
-    # Serve the preview under the path Read the Docs gives it, such as /en/63/.
+    # Serve the preview under the path of its canonical URL. Pull request
+    # previews are served at the root, so that path is usually empty.
     - >-
       bundle exec jekyll build
       --destination "$READTHEDOCS_OUTPUT/html"
-      --baseurl "$(ruby -ruri -e 'print URI(ENV["READTHEDOCS_CANONICAL_URL"]).path.chomp("/")')"
+      --baseurl "/${READTHEDOCS_CANONICAL_URL#*://*/}"

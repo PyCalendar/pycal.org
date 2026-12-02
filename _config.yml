@@ -6,3 +6,10 @@ permalink: pretty
 
 plugins:
   - jekyll-sitemap
+
+exclude:
+  - CODE_OF_CONDUCT.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - Makefile
+  - README.md

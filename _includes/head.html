@@ -2,7 +2,8 @@
 {%- assign full_title = page_title -%}
 {%- if page.title -%}{%- assign full_title = page.title | append: ' | ' | append: site.title -%}{%- endif -%}
 {%- assign description = page.description | default: site.description -%}
-{%- assign og_image = page.og_image | default: '/assets/og-default.png' | prepend: site.url -%}
+{%- assign og_image = page.og_image | default: '/assets/og-default.png' -%}
+{%- unless og_image contains '://' -%}{%- assign og_image = og_image | prepend: site.url -%}{%- endunless -%}
 {%- assign canonical = page.url | prepend: site.url -%}
 
 <meta charset="UTF-8">
