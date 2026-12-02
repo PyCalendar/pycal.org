@@ -13,4 +13,4 @@ build:
     - >-
       bundle exec jekyll build
       --destination "$READTHEDOCS_OUTPUT/html"
-      --baseurl "$(ruby -ruri -e 'print URI(ENV["READTHEDOCS_CANONICAL_URL"]).path.chomp("/")')"
+      --baseurl "/$READTHEDOCS_LANGUAGE/$READTHEDOCS_VERSION"
