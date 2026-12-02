@@ -30,4 +30,4 @@ Get help for all targets.
 
 Pushes to `main` are automatically built and deployed to GitHub Pages.
 
-Read the Docs builds a preview of every pull request (see `.readthedocs.yaml`). The pull request's checks link to it.
+Read the Docs builds a preview of every pull request. The pull request's CI checks contain a link to it. See `.readthedocs.yaml` for configuration.
