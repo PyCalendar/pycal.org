@@ -73,9 +73,17 @@
   url: https://calendaring-jmap.readthedocs.io/
   badge: stable
   badge_label: Stable
-  description: "Calendar operations over JMAP (RFC 8620 and the JMAP Calendars draft), including scheduling, free/busy, attachments, and push notifications."
+  description: "Calendar operations over JMAP (RFC 8620, JMAP core) and the JMAP Calendars draft, with synchronous and asynchronous clients."
   categories:
     - client-server
+    - lib
+
+- name: calendaring-sync
+  url: https://github.com/PyCalendar/calendaring-sync
+  badge: beta
+  badge_label: Beta
+  description: "Sync state for calendar apps. Fetch only what changed, keep local edits until they're sent, and catch conflicts instead of losing a change. Sync and async."
+  categories:
     - lib
 
 - name: calendaring
@@ -168,7 +176,7 @@
 
 - name: sphinx-icalendar
   url: https://sphinx-icalendar.readthedocs.io/
-  badge: poc
+  badge: alpha
   badge_label: Alpha
   description: "Sphinx extension that renders iCalendar and jCal code blocks in documentation as interactive event tables, next to the source."
   categories:

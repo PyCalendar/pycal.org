@@ -27,10 +27,12 @@
   linkedin: https://www.linkedin.com/in/sashankbhamidi/
   mastodon: https://fosstodon.org/@sashank
   avatar: SB
-  bio: "Sashank is the Founder of BizCred and does open source on the side. He built JMAP calendar support into python-caldav from scratch, and maintains icalendar and icalendar-anonymizer."
+  bio: "Sashank is the Founder of BizCred and does open source on the side. He maintains calendaring-jmap, calendaring-sync, icalendar, and icalendar-anonymizer."
   packages:
     - icalendar
     - icalendar-anonymizer
+    - calendaring-jmap
+    - calendaring-sync
 
 - name: Abe Hanoka
   github: abe-101
