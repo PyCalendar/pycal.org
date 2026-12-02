@@ -10,8 +10,8 @@ description: "How the Python Calendaring Ecosystem handles generative AI in cont
     <div class="prose">
 
       <p>We want to protect the joy, goodwill, and volunteer time of the maintainers and contributors of the Python Calendaring Ecosystem (PCE). Reviewers want to work with people, not with generated output.</p>
-      <p>This policy applies to every contribution to a PCE package that isn't merged by December 1, 2026, including pull requests opened before that date. It's based on <a href="https://nlnet.nl/foundation/policies/generativeAI/2.0/" target="_blank" rel="noopener">NLnet's policy on the use of generative AI, version 2.0</a>, and it's the default for every PCE package. A package may adapt it in its own contributing documentation, so check that documentation before you contribute.</p>
-      <p>Generative AI (GenAI) means large language models, code assistants, and image or diffusion models. Other automation, such as linters, formatters, code generators that follow a fixed specification, and fuzz testing, is not covered by this policy and is welcome.</p>
+      <p>This policy is based on <a href="https://nlnet.nl/foundation/policies/generativeAI/2.0/" target="_blank" rel="noopener">NLnet's policy on the use of generative AI, version 2.0</a>. It's the default for every PCE package. A package may adapt or override it.</p>
+      <p>Generative artificial intelligence (GenAI) includes large language models, code assistants, and image or diffusion models. Other automation—including linters, formatters, code generators that follow a fixed specification, or fuzz testing—is excluded from this policy and is welcome.</p>
 
       {% include heading.html title="Read-only use" %}
       <p>You may use GenAI only in a read-only way. It can look at your work and tell you what it finds, but everything you submit must be written by you.</p>
@@ -24,7 +24,7 @@ description: "How the Python Calendaring Ecosystem handles generative AI in cont
         <li>suggest tests that might be missing</li>
         <li>run the tests and checks, and tell you what fails and why, without changing any files</li>
       </ul>
-      <p>You then make every fix and write every test yourself. Build a working solution before you have it reviewed. Asking GenAI what to do next, and then doing what it says, is not read-only use.</p>
+      <p>You then make every fix and write every test yourself. Build a working solution before you have it reviewed.</p>
 
       {% include heading.html title="What you may not use GenAI for" id="not-allowed" %}
       <p>You may not use GenAI to produce anything you contribute, including:</p>
@@ -36,15 +36,14 @@ description: "How the Python Calendaring Ecosystem handles generative AI in cont
         <li>translations of your own text, beyond plain word-for-word machine translation</li>
         <li>a dependency or separate package that you generated, to bring its code into a PCE package indirectly</li>
       </ul>
-      <p>You may use GenAI to find a security issue, but write the report yourself. Don't use GenAI as a coding partner, and don't contribute through an account that is run by an AI agent.</p>
-
-      {% include heading.html title="Accessibility exception" %}
-      <p>If you rely on GenAI as assistive technology, for example because a visual or motor impairment makes reading or typing difficult, you may use it for that purpose. Disclose that you did, as described in the next section.</p>
+      <p>You may use GenAI to find a security issue, but write the report yourself.</p>
+      <p>Don't use GenAI as a coding partner</p>
+      <p>Don't contribute through an account that is run by an AI agent.</p>
 
       {% include heading.html title="Disclosure" %}
       <p>If you used GenAI in any way while working on a contribution, disclose it in two places:</p>
       <ul>
-        <li>In each commit, as a trailer at the end of the commit message, stating the tool, the model and its version, and what you used it for. For example: <code>GenAI: Example Assistant 2.1, reviewed the parser changes for edge cases</code></li>
+        <li>In each commit, as a trailer at the end of the commit message, stating the tool, the model and its version, and what you used it for. For example: <code>GenAI: Example Assistant 2.1, reviewed the parser changes for edge cases</code>. One automation tool for this purpose is <a href="https://github.com/PyCalendar/ai-prompt-auto-commit" target="_blank" rel="noopener">ai-prompt-auto-commit</a>.</li>
         <li>In the pull request description, in your own words.</li>
       </ul>
       <p>The commit trailer keeps the record in the project's history, where it stays available without a GitHub account.</p>
@@ -58,13 +57,12 @@ description: "How the Python Calendaring Ecosystem handles generative AI in cont
       </ul>
 
       {% include heading.html title="Enforcement" %}
-      <p>Maintainers don't review contributions that break this policy, including undisclosed use of GenAI. They may close such contributions, and anything they consider spam, without giving feedback. This includes pull requests opened before December 1, 2026. If your pull request is closed, you may open a new one that follows this policy.</p>
+      <p>Maintainers don't review contributions that break this policy, including undisclosed use of GenAI. They may close such contributions without giving feedback. If your pull request is closed, you may open a new one that follows this policy.</p>
       <p>Maintainers may also suspend, ban, or report users, as described in PCE's <a href="/code-of-conduct">Code of Conduct</a>.</p>
       <p>To report a suspected violation, email <a href="mailto:team@pycal.org">team@pycal.org</a>.</p>
 
-      {% include heading.html title="Use of GenAI in PCE packages" id="use-in-pce" %}
-      <p>From December 1, 2026, PCE packages use GenAI only in the read-only ways this policy allows, unless a package's own policy says otherwise. Each use is disclosed in the commits and pull request of the contribution it was part of.</p>
-      <p>Some earlier contributions were written with GenAI. They're disclosed in the commit messages and change logs of the packages they went into.</p>
+      {% include heading.html title="Effective date" id="effective-date" %}
+      <p>This AI policy is effective December 1, 2026.</p>
 
     </div>
   </div>
