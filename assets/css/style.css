@@ -118,6 +118,15 @@ a:hover {
   padding: 0 2rem;
 }
 
+/* Unordered and ordered lists */
+ul, ol {
+  font-size: 0.9375rem;
+  color: var(--stone-600);
+  line-height: 1.8rem;
+  margin-left: 2rem;
+  margin-bottom: 1.1rem;
+}
+
 /* Navigation */
 
 nav {
