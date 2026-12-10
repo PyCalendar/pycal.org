@@ -118,15 +118,6 @@ a:hover {
   padding: 0 2rem;
 }
 
-/* Unordered and ordered lists */
-ul, ol {
-  font-size: 0.9375rem;
-  color: var(--stone-600);
-  line-height: 1.8rem;
-  margin-left: 2rem;
-  margin-bottom: 1.1rem;
-}
-
 /* Navigation */
 
 nav {
@@ -555,11 +546,31 @@ code {
   margin-top: 0;
 }
 
-.prose p {
+.prose h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--stone-900);
+  margin-top: 1.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.prose p,
+.prose ul,
+.prose ol {
   font-size: 0.9375rem;
   color: var(--stone-600);
   line-height: 1.8;
   margin-bottom: 1.1rem;
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.25rem;
+}
+
+.prose li + li {
+  margin-top: 0.25rem;
 }
 
 .prose p:last-child {
