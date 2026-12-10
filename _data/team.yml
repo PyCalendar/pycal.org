@@ -1,5 +1,6 @@
 - name: Nicco Kunzmann
   github: niccokunzmann
+  pypi: NiccoKunzmann
   linkedin:
   mastodon: https://toot.wales/@niccokunzmann
   avatar: NK
@@ -15,6 +16,7 @@
 
 - name: Tobias Brox
   github: tobixen
+  pypi: tobixen
   linkedin:
   avatar: TB
   role: maintainer
@@ -26,6 +28,7 @@
 
 - name: Sashank Bhamidi
   github: SashankBhamidi
+  pypi: sashank
   linkedin: https://www.linkedin.com/in/sashankbhamidi/
   mastodon: https://fosstodon.org/@sashank
   avatar: SB
@@ -39,6 +42,7 @@
 
 - name: Abe Hanoka
   github: abe-101
+  pypi: abe-101
   linkedin: https://linkedin.com/in/abe101
   mastodon: https://fosstodon.org/@abe
   avatar: AH
@@ -50,6 +54,7 @@
 
 - name: Steve Piercy
   github: stevepiercy
+  pypi: stevepiercy
   linkedin:
   mastodon: https://fosstodon.org/@stevepiercy
   avatar: SP
@@ -59,6 +64,25 @@
     - icalendar
     - plone/documentation
     - sphinxcontrib-httpdomain
+
+- name: Johannes Raggam
+  github: thet
+  linkedin:
+  avatar: JR
+  role: contributor
+  bio: "Placeholder until this bio is written."
+  packages:
+    - icalendar
+
+- name: Maurits van Rees
+  github: mauritsvanrees
+  pypi: maurits
+  linkedin:
+  avatar: MR
+  role: contributor
+  bio: "Maurits is the security lead for the PCE. He is also the Plone release manager, and builds websites with Plone at Py76."
+  packages:
+    - icalendar
 
 - name: Jonas Eckert
   github: angatha

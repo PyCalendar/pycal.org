@@ -16,6 +16,9 @@
       {% if member.linkedin %}
       <a href="{{ member.linkedin }}" class="member-linkedin" target="_blank" rel="noopener">{% include icon.html name="linkedin" alt="LinkedIn" %}</a>
       {% endif %}
+      {% if member.pypi %}
+      <a href="https://pypi.org/user/{{ member.pypi }}/" class="member-pypi" target="_blank" rel="noopener">{% include icon.html name="pypi" alt="PyPI" %}</a>
+      {% endif %}
       {% if member.mastodon %}
       <a href="{{ member.mastodon }}" class="member-mastodon" target="_blank" rel="noopener">{% include icon.html name="mastodon" alt="Mastodon" %}</a>
       {% endif %}

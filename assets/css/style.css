@@ -688,6 +688,7 @@ code {
 
 .member-github,
 .member-linkedin,
+.member-pypi,
 .member-mastodon {
   font-size: 0.8rem;
   font-family: var(--font-mono);
@@ -697,6 +698,7 @@ code {
 
 .member-github:hover,
 .member-linkedin:hover,
+.member-pypi:hover,
 .member-mastodon:hover {
   color: var(--stone-900);
   text-decoration: none;
