@@ -1,0 +1,31 @@
+{%- assign member = include.member -%}
+{%- assign avatar_path = "/assets/img/team/" | append: member.github | append: ".jpg" -%}
+{%- assign avatar_file = site.static_files | where: "path", avatar_path | first -%}
+<div class="member-card">
+  <div class="member-avatar">
+    {%- if avatar_file -%}
+    <img src="{{ avatar_path | relative_url }}" alt="" loading="lazy">
+    {%- else -%}
+    {{ member.avatar }}
+    {%- endif -%}
+  </div>
+  <div class="member-info">
+    <div class="member-header">
+      {% include heading.html title=member.name class="member-name" level=3 %}
+      <a href="https://github.com/{{ member.github }}" class="member-github" target="_blank" rel="noopener">{% include icon.html name="github" alt="GitHub" %}</a>
+      {% if member.linkedin %}
+      <a href="{{ member.linkedin }}" class="member-linkedin" target="_blank" rel="noopener">{% include icon.html name="linkedin" alt="LinkedIn" %}</a>
+      {% endif %}
+      {% if member.mastodon %}
+      <a href="{{ member.mastodon }}" class="member-mastodon" target="_blank" rel="noopener">{% include icon.html name="mastodon" alt="Mastodon" %}</a>
+      {% endif %}
+    </div>
+    <p class="member-bio">{{ member.bio }}</p>
+    <div class="member-packages">
+      {% for pkg in member.packages %}
+      <span>{{ pkg }}</span>
+
+      {% endfor %}
+    </div>
+  </div>
+</div>
