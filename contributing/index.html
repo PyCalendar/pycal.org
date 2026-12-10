@@ -1,0 +1,36 @@
+---
+layout: page
+title: Contributing
+hero_sub: How to contribute to the Python Calendaring Ecosystem
+description: "How to contribute to the Python Calendaring Ecosystem, with each package's issues and contributing guide."
+---
+
+<section class="section">
+  <div class="container">
+    <div class="prose">
+
+      <p>Each PCE package has its own repository, issues, and contributing guide. Pick a package below and read its guide before you start.</p>
+
+      {% include heading.html title="Agree to the rules first" %}
+      <p>Before you open an issue, pull request, or discussion in a PyCalendar repository, agree to our <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a> and <a href="{{ '/ai-policy' | relative_url }}">AI policy</a> at <a href="https://join.pycal.org" target="_blank" rel="noopener">join.pycal.org</a>.</p>
+
+      {% include heading.html title="Packages" %}
+      <ul>
+        {% assign packages = site.data.packages | sort: "name" %}
+        {% for pkg in packages %}
+        <li><strong>{{ pkg.name }}</strong>: <a href="https://github.com/{{ pkg.repo }}/issues" target="_blank" rel="noopener">issues</a>{% if pkg.contributing %}, <a href="{{ pkg.contributing }}" target="_blank" rel="noopener">contributing guide</a>{% endif %}</li>
+        {% endfor %}
+      </ul>
+
+      {% include heading.html title="Before you start" %}
+      <p>Comment on the issue you want to work on, so a maintainer can confirm the approach. For a larger change, open an issue first.</p>
+
+      {% include heading.html title="Bug reports" %}
+      <p>Include the calendar file or server response that shows the problem. Remove private data first, for example with <a href="https://icalendar-anonymizer.com/" target="_blank" rel="noopener">icalendar-anonymizer</a>.</p>
+
+      {% include heading.html title="Questions" %}
+      <p>Ask in <a href="https://github.com/orgs/PyCalendar/discussions" target="_blank" rel="noopener">GitHub Discussions</a> or in our <a href="https://matrix.to/#/%23pycal:chat.pycal.org" target="_blank" rel="noopener">chat</a>.</p>
+
+    </div>
+  </div>
+</section>
