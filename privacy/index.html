@@ -1,0 +1,158 @@
+---
+layout: page
+title: Privacy policy
+hero_sub: How PyCalendar collects and uses personal data
+description: "PyCalendar's privacy policy for pycal.org, join.pycal.org, chat.pycal.org and PyCalendar's GitHub repositories: what is collected, why, who it is shared with, how long it is kept, and your rights."
+---
+
+<section class="section">
+  <div class="container">
+    <div class="prose">
+
+      <p>Last updated: December 10, 2026</p>
+
+      <p>This policy explains what personal data we collect, why we collect it, who else receives it, how long we keep it, and what rights you have. We collect as little personal data as we can.</p>
+
+      {% include heading.html title="Who is responsible" %}
+      <p>The <a href="{{ '/team#maintainers' | relative_url }}">PyCalendar maintainers</a> ("PyCalendar", "PyCal", "we", "us", or "our") are jointly responsible for your personal data. PyCalendar is a volunteer open source project, not a registered company or organization. You can reach all of us at <a href="mailto:team@pycal.org">team@pycal.org</a>. You can make a request about your data to any of us, and we will deal with it together.</p>
+      <p>This policy covers:</p>
+      <ul>
+        <li><strong>pycal.org</strong>, our website</li>
+        <li><strong><a href="https://join.pycal.org" target="_blank" rel="noopener">join.pycal.org</a></strong>, where you agree to <a href="https://join.pycal.org/rules" target="_blank" rel="noopener">our rules</a> before you contribute</li>
+        <li><strong>our repositories on GitHub</strong>, where our automated tool, PyCal Gate, checks new issues, pull requests, and discussions</li>
+        <li><strong>chat.pycal.org</strong>, our chat server, which hosts our public chat channels</li>
+      </ul>
+      <p>PyCal Gate is a program, not a person. It checks whether the people who open issues, pull requests, and discussions in our repositories have agreed to our rules on join.pycal.org. On GitHub, its comments appear under the name pycal-gate, with a "bot" label. See <a href="#automated-decisions">Automated decisions</a> for what it does when someone has not agreed.</p>
+      <p>This policy applies to everyone in the same way, regardless of where you live.</p>
+
+      {% include heading.html title="What we collect" %}
+      <p>We do not track you or use analytics, and we do not use your personal data for marketing.</p>
+
+      {% include heading.html title="On pycal.org" id="collect-pycal-org" level=3 %}
+      <p>We collect no personal data on pycal.org, and the site does not load content from other websites.</p>
+      <p>The site's host, GitHub Pages, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener">logs the IP address of every visitor for security purposes</a>. When someone proposes a change to the site, Read the Docs hosts a preview of it, under <a href="https://docs.readthedocs.com/platform/stable/privacy-policy.html" target="_blank" rel="noopener">its own privacy policy</a>.</p>
+
+      {% include heading.html title="On join.pycal.org" id="collect-join-pycal-org" level=3 %}
+      <p>You sign in with your GitHub account. GitHub sends us your public profile, but we keep only your GitHub account's ID number. join.pycal.org does not read or store your IP address. We never receive your password, we do not request access to your repositories or to any other data on your GitHub account, and we cancel the temporary access that GitHub gives us as soon as we have read your ID.</p>
+      <p>When you agree to our rules, we record which versions of the <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a>, the <a href="{{ '/ai-policy' | relative_url }}">AI policy</a>, and the <a href="https://join.pycal.org/agreements/contributor-terms" target="_blank" rel="noopener">contributor terms</a> you agreed to, and when. When we change a document in a way that needs everyone to agree again, we record whether you agree to the new version before the deadline.</p>
+
+      {% include heading.html title="In our repositories" id="collect-repositories" level=3 %}
+      <p>When someone opens or reopens an issue, pull request, or discussion in one of our repositories, PyCal Gate gets the item's repository and number from GitHub, along with the GitHub username and ID number of the person who opened it, and, for a reopened item, of the person who reopened it. Once an hour, it also looks at recent items in case it missed one. It then:</p>
+      <ul>
+        <li>checks whether the author has agreed to our rules</li>
+        <li>checks on GitHub whether the author is allowed to make changes to the repository, for example as a maintainer</li>
+        <li>records which issue, pull request, or discussion it checked</li>
+        <li>if it closes the item, keeps the author's GitHub username and ID only until it has closed it</li>
+      </ul>
+      <p>We receive this information from GitHub, not from you. We collect it whether or not you have used join.pycal.org.</p>
+
+      {% include heading.html title="By email" id="collect-email" level=3 %}
+      <p>If you write to team@pycal.org, we receive your email address and your message.</p>
+
+      {% include heading.html title="In our chat channels" id="collect-chat" level=3 %}
+      <p>Anyone can join our public chat channels on chat.pycal.org with their own chat account. When you do, chat.pycal.org stores your chat ID, your display name and profile picture, and everything you post, including files. What you post is visible to everyone in the channel. Other members' chat servers keep their own copies, which we do not control and are not responsible for.</p>
+      <p>Like most web servers, chat.pycal.org keeps logs of the IP addresses of the browsers and chat servers that connect to it, to keep it running and secure. It deletes these logs after a few days.</p>
+
+      {% include heading.html title="Why we use it" %}
+      <p>We use your personal data only to:</p>
+      <ul>
+        <li>allow people who have agreed to our rules to open issues, pull requests, and discussions</li>
+        <li>protect our projects from spam, bots, and AI-generated contributions</li>
+        <li>keep a record of who agreed to which rules and of what PyCal Gate did, so that we can check our tools, correct mistakes, and show what happened in the event of a dispute</li>
+        <li>run our public chat channels</li>
+        <li>answer your emails</li>
+      </ul>
+      <p>Where the law requires a legal basis for using personal data, ours is:</p>
+      <ul>
+        <li><strong>European Union, European Economic Area, and United Kingdom:</strong> under the <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener">General Data Protection Regulation (GDPR)</a> and the <a href="https://www.legislation.gov.uk/eur/2016/679/contents" target="_blank" rel="noopener">UK GDPR</a>, our legitimate interest (Article 6(1)(f)) in keeping our projects safe, in knowing that the people who contribute to them have agreed to our rules, in being able to show that they did, in running our chat channels, and in answering your messages.</li>
+        <li><strong>India:</strong> under the <a href="https://egazette.gov.in/WriteReadData/2023/248045.pdf" target="_blank" rel="noopener">Digital Personal Data Protection Act, 2023</a>, we use the data that you voluntarily give us on join.pycal.org, by email, or in our chat channels, for the purposes described above (Section 7(a)). Information that you have made public on GitHub, such as your username and your issues, pull requests, and discussions, is outside the scope of the Act (Section 3(c)(ii)).</li>
+      </ul>
+      <p>You have the right to object to this use of your data; see <a href="#your-rights">Your rights</a>.</p>
+
+      {% include heading.html title="Automated decisions" %}
+      <p>PyCal Gate makes its decisions automatically, without a person reviewing each case. It mainly looks at two things: whether you have agreed to our rules, and whether you are allowed to make changes to the repository, for example as a maintainer.</p>
+      <p>In repositories where we have set PyCal Gate to close items, if you have not agreed to our rules, it closes and locks your new issue, pull request, or discussion. It posts a public comment that mentions your GitHub username and states the reason: either you have not agreed to our rules, or our rules have changed since you last agreed to them.</p>
+      <p>This decision affects only that item. You can:</p>
+      <ul>
+        <li>agree to our rules and open a new item</li>
+        <li>ask a maintainer to reopen and unlock the item</li>
+        <li>contact us at <a href="mailto:team@pycal.org">team@pycal.org</a> if you believe the decision was wrong</li>
+      </ul>
+
+      {% include heading.html title="Cookies" %}
+      <p>join.pycal.org uses two cookies, both only for signing in:</p>
+      <ul>
+        <li>one during sign-in, for up to 10 minutes</li>
+        <li>one that keeps you signed in, for up to 8 hours</li>
+      </ul>
+      <p>These cookies are strictly necessary for signing in, so we do not ask for your consent to them. pycal.org uses no cookies.</p>
+
+      {% include heading.html title="Who we share it with" %}
+      <p>We do not sell your personal data, and we do not give it to anyone for their own purposes. The following services receive it when you use our sites, our repositories, or our email:</p>
+      <ul>
+        <li><strong>Cloudflare</strong> hosts join.pycal.org, under <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">its own privacy policy</a>. Cloudflare receives your IP address when you visit join.pycal.org and may record it, for example when an error occurs.</li>
+        <li><strong>Zoho</strong> provides our email service, under <a href="https://www.zoho.com/privacy.html" target="_blank" rel="noopener">its own privacy policy</a>. Email sent to team@pycal.org is also forwarded to the personal mailboxes of some maintainers.</li>
+        <li><strong>GitHub</strong> hosts pycal.org and our repositories, and provides sign-in. GitHub handles this data under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">its own privacy statement</a>. Content posted in our repositories is public.</li>
+      </ul>
+      <p>The maintainers receive automatic alerts about join.pycal.org and PyCal Gate in a private channel on our own chat server, chat.pycal.org. Only the maintainers have access to it, and it is used only for these alerts. Alerts contain counts, repository names, and links to public issues, pull requests, and discussions. They never contain usernames. Copies of the alerts are also kept on the chat servers of maintainers who use accounts elsewhere.</p>
+
+      {% include heading.html title="Where your data is stored" %}
+      <p>Your personal data may be stored or processed in a country other than your own:</p>
+      <ul>
+        <li>join.pycal.org's data is stored in the European Union, but each visit is handled by the Cloudflare data center nearest to you</li>
+        <li>GitHub and Cloudflare are United States companies, and GitHub stores its data in the United States</li>
+        <li>Zoho stores our email in the United States</li>
+        <li>chat.pycal.org runs on a server operated by one of our maintainers in the United Kingdom</li>
+        <li>our maintainers live in several countries, and their personal mailboxes and chat servers may be located anywhere</li>
+      </ul>
+      <p>For transfers from the European Economic Area and the United Kingdom, GitHub and Cloudflare state that they comply with the <a href="https://www.dataprivacyframework.gov/" target="_blank" rel="noopener">EU-U.S. Data Privacy Framework</a> and its UK Extension, and Zoho states that it relies on the European Commission's <a href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en" target="_blank" rel="noopener">standard contractual clauses</a>. Some of the countries where our maintainers live, such as India and the United States, are not recognized by the European Commission or the United Kingdom as offering equivalent protection.</p>
+      <p>Each provider mentioned above, including the maintainers' own email and chat providers, is subject to the laws of the countries where it operates, and may be required under those laws to keep or disclose the data it holds, independently of this policy.</p>
+
+      {% include heading.html title="How long we keep it" %}
+
+      {% include heading.html title="Our records" id="keep-ours" level=3 %}
+      <ul>
+        <li><strong>Your agreement:</strong> your GitHub account's ID number and the rules you agreed to, until you ask us to delete them. We keep them to show which rules applied when you contributed.</li>
+        <li><strong>Sign-in:</strong> your GitHub account's ID number, until you sign out, and for no longer than about 9 hours.</li>
+        <li><strong>PyCal Gate checks:</strong> which issues, pull requests, and discussions PyCal Gate checked and what it decided, for 90 days. These records identify the item, not its author, although the author is visible on GitHub.</li>
+        <li><strong>Closing an item:</strong> the author's GitHub username and ID, until the item is closed, which usually takes seconds. If closing fails repeatedly, for up to about 16 days, or longer if a maintainer retries.</li>
+        <li><strong>PyCal Gate comments:</strong> which items PyCal Gate has commented on, permanently, so that it never comments on the same item twice.</li>
+        <li><strong>Activity record:</strong> a permanent record of what happened, such as a person agreeing to our rules or PyCal Gate closing an item.</li>
+        <li><strong>Emails:</strong> until you ask us to delete them, unless we still need them to handle a report or request, or to establish or defend a legal claim. When we delete your emails, each maintainer also deletes the copies forwarded to them. We keep your deletion request itself for as long as a legal claim about it could still be brought, as a record that we received it and carried it out.</li>
+        <li><strong>Chat messages and your chat profile:</strong> for as long as the channel exists. You can delete your own messages at any time. We then remove their content from chat.pycal.org within 7 days, but we cannot remove copies held by other members' chat servers.</li>
+        <li><strong>Chat alerts:</strong> indefinitely.</li>
+      </ul>
+      <p>The activity record does not identify people by name or account. It refers to each person by a random code, and once we delete your data, we hold nothing that links that code to you. The activity record does refer to issues, pull requests, and discussions by repository and number, and their authors are visible on GitHub.</p>
+      <p>Deleted data may remain in our database backups for up to 7 days.</p>
+      <p>We may keep data for longer than stated above, or disclose it, if the law requires it, for example to comply with a court order or a request from a public authority, or if we need it to establish or defend a legal claim.</p>
+
+      {% include heading.html title="On GitHub" id="keep-github" level=3 %}
+      <p>Content posted in our repositories remains on GitHub for as long as the repository exists. This includes your issues, pull requests, discussions, and comments, and the comments that PyCal Gate posts. GitHub, not PyCalendar, retains this content, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">its own privacy statement</a>.</p>
+      <p>Deleting your data from join.pycal.org does not remove anything from GitHub. You can edit or delete your own comments on GitHub at any time. To request removal of a comment that PyCal Gate posted about you, contact us at <a href="mailto:team@pycal.org">team@pycal.org</a>.</p>
+
+      {% include heading.html title="Children" %}
+      <p>join.pycal.org requires a GitHub account, and <a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service" target="_blank" rel="noopener">GitHub's terms</a> require users to be at least 13 years old. We do not knowingly collect personal data from anyone younger.</p>
+      <p>If you live in India and are under 18, a parent or guardian must agree to our rules on your behalf before you sign in to join.pycal.org. Your parent or guardian can ask us to delete your data at any time.</p>
+
+      {% include heading.html title="Your rights" %}
+      <p>You have the right to ask us to:</p>
+      <ul>
+        <li>give you a copy of your personal data, and tell you who else we have shared it with</li>
+        <li>correct, complete, or update it</li>
+        <li>delete it</li>
+        <li>restrict how we use it</li>
+        <li>let a person you nominate exercise these rights for you if you die or become unable to</li>
+      </ul>
+      <p>You also have the right to object to how we use your personal data. If you object, we will stop, unless we have compelling grounds to continue, which we will explain to you.</p>
+      <p>To make a request or a complaint, contact us at <a href="mailto:team@pycal.org">team@pycal.org</a>. We will respond within one month. If a request is complex, we may need up to two more months, and we will tell you why. We may first ask you to confirm that the GitHub account concerned is yours, to make sure that we do not disclose your personal data to someone else.</p>
+      <p>If you are not satisfied with our response, you have the right to complain to the data protection authority in your country, where one exists, such as <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank" rel="noopener">the authorities in the European Economic Area</a>, the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">UK Information Commissioner's Office</a>, or the <a href="https://dpbi.gov.in/" target="_blank" rel="noopener">Data Protection Board of India</a>. In India, you must contact us before you complain to the Board.</p>
+
+      {% include heading.html title="If you do not provide personal data" id="no-data" %}
+      <p>You are not required to provide any personal data. Without agreeing to our rules, you can still read and comment in our repositories. However, in repositories where we have set PyCal Gate to close items, you cannot open new issues, pull requests, or discussions. If we delete your agreement, the same applies until you agree again.</p>
+
+      {% include heading.html title="Changes to this policy" id="changes" %}
+      <p>When we change this policy, we update the date at the top of this page.</p>
+
+    </div>
+  </div>
+</section>
