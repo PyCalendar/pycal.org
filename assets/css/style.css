@@ -172,7 +172,7 @@ nav {
 }
 
 .nav-links li:has(a.active) {
-  display: none;
+  text-decoration: underline;
 }
 
 /* Hamburger — hidden on desktop */
