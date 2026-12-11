@@ -846,6 +846,12 @@ footer {
   color: var(--stone-400);
 }
 
+/* Code of Conduct */
+
+span.adaptation {
+  text-decoration: dashed underline;
+}
+
 /* Tablet (768px and below) */
 
 @media (max-width: 768px) {
