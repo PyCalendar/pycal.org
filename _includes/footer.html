@@ -22,7 +22,7 @@
             {% if item.url contains "://" %}
             <li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.label }}</a></li>
             {% else %}
-            {% unless page.url contains item.url %}<li><a href="{{ item.url | relative_url }}">{{ item.label }}</a></li>{% endunless %}
+            <li><a href="{{ item.url | relative_url }}">{{ item.label }}</a></li>
             {% endif %}
           {% endfor %}
         </ul>
