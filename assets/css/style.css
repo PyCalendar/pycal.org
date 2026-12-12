@@ -171,8 +171,8 @@ nav {
   text-decoration: none;
 }
 
-.nav-links li:has(a.active) {
-  display: none;
+.nav-links a[aria-current="page"] {
+  text-decoration: underline;
 }
 
 /* Hamburger — hidden on desktop */
@@ -942,7 +942,7 @@ footer {
   }
 
   .nav-links li a:hover,
-  .nav-links li a.active {
+  .nav-links li a[aria-current="page"] {
     color: var(--accent);
     background: var(--stone-50);
   }
