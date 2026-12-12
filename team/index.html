@@ -3,45 +3,19 @@ layout: page
 title: Team
 eyebrow: The people behind the software
 hero_sub: Small team, deep specifications, real servers. We welcome new contributors.
-description: "The maintainers behind the Python Calendaring Ecosystem. Meet the team that maintains icalendar, python-caldav, recurring-ical-events, and other packages in the ecosystem."
+description: "The maintainers and contributors behind the Python Calendaring Ecosystem, who maintain icalendar, python-caldav, recurring-ical-events, and other packages in the ecosystem."
 ---
-
-<section class="section">
+{% for group in site.data.team_sections %}
+{%- assign people = site.data.team | where: "role", group.role -%}
+<section class="section{% if group.alt %} section-alt{% endif %}">
   <div class="container">
+    {% include heading.html title=group.title id=group.id class="section-title" %}
+    <p class="section-desc">{{ group.description }}</p>
     <div class="team-list">
-
-      {% for member in site.data.team %}
-      <div class="member-card">
-        {%- assign avatar_path = "/assets/img/team/" | append: member.github | append: ".jpg" -%}
-        {%- assign avatar_file = site.static_files | where: "path", avatar_path | first %}
-        <div class="member-avatar">
-          {%- if avatar_file -%}
-          <img src="{{ avatar_path | relative_url }}" alt="" loading="lazy">
-          {%- else -%}
-          {{ member.avatar }}
-          {%- endif -%}
-        </div>
-        <div class="member-info">
-          <div class="member-header">
-            {% include heading.html title=member.name class="member-name" %}
-            <a href="https://github.com/{{ member.github }}" class="member-github" target="_blank" rel="noopener">{% include icon.html name="github" alt="GitHub" %}</a>
-            {% if member.linkedin %}
-            <a href="{{ member.linkedin }}" class="member-linkedin" target="_blank" rel="noopener">{% include icon.html name="linkedin" alt="LinkedIn" %}</a>
-            {% endif %}
-            {% if member.mastodon %}
-            <a href="{{ member.mastodon }}" class="member-mastodon" target="_blank" rel="noopener">{% include icon.html name="mastodon" alt="Mastodon" %}</a>
-            {% endif %}
-          </div>
-          <p class="member-bio">{{ member.bio }}</p>
-          <div class="member-packages">
-            {% for pkg in member.packages %}
-            <span>{{ pkg }}</span>
-            {% endfor %}
-          </div>
-        </div>
-      </div>
+      {% for member in people %}
+      {% include member-card.html member=member %}
       {% endfor %}
-
     </div>
   </div>
 </section>
+{% endfor %}
