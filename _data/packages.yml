@@ -1,5 +1,7 @@
 - name: icalendar
   url: https://icalendar.readthedocs.io/
+  repo: PyCalendar/icalendar
+  contributing: https://icalendar.readthedocs.io/en/stable/contribute/
   badge: stable
   badge_label: Stable
   description: "RFC 5545 parser and generator for iCalendar files. The foundation for every other package in this ecosystem."
@@ -10,6 +12,8 @@
 
 - name: python-caldav
   url: https://caldav.readthedocs.io/
+  repo: python-caldav/caldav
+  contributing: https://github.com/python-caldav/caldav/blob/master/CONTRIBUTING.md
   badge: stable
   badge_label: Stable
   description: "The only actively maintained Python CalDAV client. Sync and async, scheduling, free/busy, JMAP. Tested against a dozen real servers. Used by Home Assistant."
@@ -19,6 +23,8 @@
 
 - name: recurring-ical-events
   url: https://recurring-ical-events.readthedocs.io/
+  repo: PyCalendar/recurring-ical-events
+  contributing: https://recurring-ical-events.readthedocs.io/en/stable/community/index.html
   badge: stable
   badge_label: Stable
   description: "Give it a calendar and a date range, get back every occurrence, exceptions and overrides included."
@@ -28,6 +34,8 @@
 
 - name: icalendar-searcher
   url: https://github.com/pycalendar/icalendar-searcher
+  repo: PyCalendar/icalendar-searcher
+  contributing: https://github.com/PyCalendar/icalendar-searcher/blob/main/CONTRIBUTING.md
   badge: stable
   badge_label: Stable
   description: "Client-side search and filtering for iCalendar data for when the server doesn't support the query you need."
@@ -37,6 +45,8 @@
 
 - name: python-mergecal
   url: https://mergecal.readthedocs.io/
+  repo: mergecal/python-mergecal
+  contributing: https://mergecal.readthedocs.io/en/stable/contributing.html
   badge: stable
   badge_label: Stable
   description: "Merge multiple iCalendar feeds into one. Handles Google Calendar's timezone quirks, deduplicates events. Running in production at MergeCal.org and MyHebrewDates.com."
@@ -46,6 +56,8 @@
 
 - name: x-wr-timezone
   url: https://pypi.org/project/x-wr-timezone/
+  repo: PyCalendar/x-wr-timezone
+  contributing: https://github.com/PyCalendar/x-wr-timezone/blob/main/CONTRIBUTING.md
   badge: stable
   badge_label: Stable
   description: "Fixes the non-standard X-WR-TIMEZONE property that Google Calendar exports, so iCalendar files work correctly in strict parsers."
@@ -55,6 +67,8 @@
 
 - name: ics-query
   url: https://github.com/pycalendar/ics-query
+  repo: PyCalendar/ics-query
+  contributing: https://github.com/PyCalendar/ics-query/blob/main/CONTRIBUTING.md
   badge: stable
   badge_label: Stable
   description: "Query iCalendar files by time range and component type from the command line. Outputs valid iCalendar files. Available via Homebrew, Windows, or Python package managers."
@@ -63,6 +77,8 @@
 
 - name: ical2jcal
   url: https://pycalendar.github.io/ical2jcal/
+  repo: PyCalendar/ical2jcal
+  contributing: https://github.com/PyCalendar/ical2jcal/blob/main/CONTRIBUTING.md
   badge: stable
   badge_label: Stable
   description: "Converts between iCalendar (RFC 5545) and jCal (RFC 7265, JSON) formats. Available as a Python library and CLI."
@@ -71,6 +87,8 @@
 
 - name: calendaring-jmap
   url: https://calendaring-jmap.readthedocs.io/
+  repo: PyCalendar/calendaring-jmap
+  contributing: https://calendaring-jmap.readthedocs.io/en/stable/contribute.html
   badge: stable
   badge_label: Stable
   description: "JMAP calendar client. Calendars, scheduling, free/busy, attachments, push notifications, and contacts. Sync and async."
@@ -80,6 +98,8 @@
 
 - name: calendaring-sync
   url: https://calendaring-sync.readthedocs.io/
+  repo: PyCalendar/calendaring-sync
+  contributing: https://calendaring-sync.readthedocs.io/en/stable/contribute.html
   badge: beta
   badge_label: Beta
   description: "Sync state for calendar apps. Fetch only what changed, keep local edits until they're sent, and catch conflicts instead of losing a change. Sync and async."
@@ -88,6 +108,8 @@
 
 - name: calendaring
   url: https://github.com/pycalendar/calendaring
+  repo: PyCalendar/calendaring
+  contributing: https://github.com/PyCalendar/calendaring/blob/main/CONTRIBUTING.md
   badge: poc
   badge_label: Pre-alpha
   description: "One Python API for calendars and task lists, sync and async. CalDAV and local files today; iCalendar feeds, JMAP, and issue trackers are on the roadmap."
@@ -97,6 +119,8 @@
 
 - name: open-web-calendar
   url: https://open-web-calendar.quelltext.eu/
+  repo: niccokunzmann/open-web-calendar
+  contributing: https://github.com/niccokunzmann/open-web-calendar/blob/master/CONTRIBUTING.md
   badge: stable
   badge_label: Stable
   description: "Embed any iCalendar feed as a web calendar. No account, no database, no tracking. Self-hostable."
@@ -107,6 +131,8 @@
 
 - name: plann
   url: https://plann.no/
+  repo: PyCalendar/plann
+  contributing: https://github.com/PyCalendar/plann/blob/master/CONTRIBUTING.md
   badge: stable
   badge_label: Stable
   description: "CLI and TUI for calendars and tasks, live against a CalDAV server. No local sync, no local storage. Successor to calendar-cli."
@@ -117,6 +143,8 @@
 
 - name: calendar-cli
   url: https://github.com/pycalendar/calendar-cli
+  repo: PyCalendar/calendar-cli
+  contributing: https://github.com/PyCalendar/calendar-cli/blob/master/CONTRIBUTING.md
   badge: sunset
   badge_label: Sunset
   description: "The original CalDAV CLI. Still works, still maintained. New users should start with plann."
@@ -125,6 +153,8 @@
 
 - name: caldav-server-tester
   url: https://github.com/python-caldav/caldav-server-tester
+  repo: python-caldav/caldav-server-tester
+  contributing: https://github.com/python-caldav/caldav-server-tester/blob/main/CONTRIBUTING.md
   badge: stable
   badge_label: Stable
   description: "Point it at a CalDAV server and get a full report of what it actually supports, not just what the documentation claims."
@@ -134,6 +164,8 @@
 
 - name: django-icalendar
   url: https://django-icalendar.readthedocs.io/
+  repo: PyCalendar/django-icalendar
+  contributing: https://django-icalendar.readthedocs.io/en/stable/contributing.html
   badge: poc
   badge_label: Proof of concept
   description: "Django models for iCalendar data, including events, recurrences, attendees, and admin integration out of the box."
@@ -142,6 +174,8 @@
 
 - name: icalendar-anonymizer
   url: https://icalendar-anonymizer.com/
+  repo: PyCalendar/icalendar-anonymizer
+  contributing: https://github.com/PyCalendar/icalendar-anonymizer/blob/main/CONTRIBUTING.md
   badge: stable
   badge_label: Stable
   description: "Strip names, emails, and locations from .ics files while keeping all timing and recurrence data intact. Library, CLI, HTTP API, web UI, and Docker image."
@@ -152,6 +186,7 @@
 
 - name: calendaring-config
   url: https://github.com/pycalendar/calendaring-config
+  repo: PyCalendar/calendaring-config
   badge: poc
   badge_label: Pre-alpha
   description: "One configuration file for caldav, calendaring, and calendaring-jmap. Describe your CalDAV servers, JMAP accounts, and .ics directories once, with secrets from a keyring or password manager."
@@ -160,6 +195,8 @@
 
 - name: icalendar-compatibility
   url: https://icalendar-compatibility.readthedocs.io/
+  repo: PyCalendar/icalendar_compatibility
+  contributing: https://github.com/PyCalendar/icalendar_compatibility/blob/main/CONTRIBUTING.md
   badge: beta
   badge_label: Beta
   description: "Reads event information such as location and description from .ics files the way their creators meant it, smoothing over how differently calendar apps write RFC 5545."
@@ -168,6 +205,8 @@
 
 - name: sphinx-icalendar
   url: https://sphinx-icalendar.readthedocs.io/
+  repo: PyCalendar/sphinx-icalendar
+  contributing: https://sphinx-icalendar.readthedocs.io/en/stable/contributing.html
   badge: alpha
   badge_label: Alpha
   description: "Sphinx extension that renders iCalendar and jCal code blocks in documentation as interactive event tables, next to the source."
@@ -176,6 +215,8 @@
 
 - name: sign.pycal.org
   url: https://sign.pycal.org/
+  repo: PyCalendar/sign.pycal.org
+  contributing: https://github.com/PyCalendar/sign.pycal.org/blob/main/CONTRIBUTING.md
   badge: stable
   badge_label: Live
   description: "Contributors sign a project's AI policy or contributor license agreement once, and a GitHub App labels and checks their pull requests. Any GitHub project can use it."
@@ -184,6 +225,8 @@
 
 - name: insight.pycal.org
   url: https://insight.pycal.org/
+  repo: PyCalendar/community-insights
+  contributing: https://github.com/PyCalendar/community-insights/blob/main/CONTRIBUTING.md
   badge: stable
   badge_label: Live
   description: "Community insights for GitHub projects: response times to issues and pull requests, contributors, and badges to show them."
@@ -192,6 +235,8 @@
 
 - name: ai-prompt-auto-commit
   url: https://github.com/pycalendar/ai-prompt-auto-commit
+  repo: PyCalendar/ai-prompt-auto-commit
+  contributing: https://github.com/PyCalendar/ai-prompt-auto-commit/blob/main/CONTRIBUTING.md
   badge: beta
   badge_label: Beta
   description: "pre-commit hook that records the prompts you send to Claude Code or Codex and appends them to your commit messages, so the history shows the AI assistance behind each change."

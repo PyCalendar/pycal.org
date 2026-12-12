@@ -22,6 +22,8 @@ columns:
         url: /software
       - label: Team
         url: /team
+      - label: Contributing
+        url: /contributing
   - title: Community
     links:
       - label: NLnet
