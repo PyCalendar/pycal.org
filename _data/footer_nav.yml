@@ -34,3 +34,5 @@ columns:
         url: /ai-policy
       - label: Code of Conduct
         url: /code-of-conduct
+      - label: Privacy
+        url: /privacy
