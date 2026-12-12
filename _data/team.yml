@@ -70,7 +70,7 @@
   linkedin:
   avatar: JR
   role: contributor
-  bio: "Placeholder until this bio is written."
+  bio: "Johannes maintained icalendar for over a decade. He continues to contribute."
   packages:
     - icalendar
 
@@ -80,7 +80,7 @@
   linkedin:
   avatar: MR
   role: contributor
-  bio: "Maurits is the security lead for the PCE. He is also the Plone release manager, and builds websites with Plone at Py76."
+  bio: "Maurits is the security liaison between the PCE and <a href=\"https://plone.org\" target=\"_blank\" rel=\"noopener\">Plone</a>. He is also the Plone release manager, and builds websites with Plone at <a href=\"https://py76.be/en\" target=\"_blank\" rel=\"noopener\">Py76</a>."
   packages:
     - icalendar
 
@@ -98,7 +98,7 @@
   linkedin:
   avatar: MV
   role: contributor
-  bio: "Mahima is a UI/UX designer. She designed the interface of icalendar-anonymizer and is designing for Open Web Calendar."
+  bio: "Mahima is a UI/UX designer. She designed the interface of <a href=\"https://icalendar-anonymizer.com/\" target=\"_blank\" rel=\"noopener\">icalendar-anonymizer</a> and is designing for <a href=\"https://open-web-calendar.quelltext.eu/\" target=\"_blank\" rel=\"noopener\">Open Web Calendar</a>."
   packages:
     - icalendar-anonymizer
     - open-web-calendar
