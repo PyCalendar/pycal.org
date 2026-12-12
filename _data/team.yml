@@ -1,8 +1,10 @@
 - name: Nicco Kunzmann
   github: niccokunzmann
+  pypi: NiccoKunzmann
   linkedin:
   mastodon: https://toot.wales/@niccokunzmann
   avatar: NK
+  role: maintainer
   bio: "Nicco holds this together. He maintains the most packages amongst the team, reviews code across the whole ecosystem, brought most of this team together, and is the primary contact for NLnet. The coordinated effort you see here is largely his doing."
   packages:
     - icalendar
@@ -14,8 +16,10 @@
 
 - name: Tobias Brox
   github: tobixen
+  pypi: tobixen
   linkedin:
   avatar: TB
+  role: maintainer
   bio: "The original. Tobias started building CalDAV tooling in 2013 because he needed it, not because it was a project. That work became calendar-cli, then python-caldav, then plann. Over a decade later he still maintains all three and knows where every server quirk is buried."
   packages:
     - python-caldav
@@ -24,9 +28,11 @@
 
 - name: Sashank Bhamidi
   github: SashankBhamidi
+  pypi: sashank
   linkedin: https://www.linkedin.com/in/sashankbhamidi/
   mastodon: https://fosstodon.org/@sashank
   avatar: SB
+  role: maintainer
   bio: "Sashank is the Founder of BizCred and does open source on the side. He maintains calendaring-jmap, calendaring-sync, icalendar, and icalendar-anonymizer."
   packages:
     - icalendar
@@ -36,9 +42,11 @@
 
 - name: Abe Hanoka
   github: abe-101
+  pypi: abe-101
   linkedin: https://linkedin.com/in/abe101
   mastodon: https://fosstodon.org/@abe
   avatar: AH
+  role: maintainer
   bio: "Abe runs <a href=\"https://mergecal.org/\" target=\"_blank\" rel=\"noopener\">MergeCal.org</a> and <a href=\"https://myhebrewdates.com/\" target=\"_blank\" rel=\"noopener\">MyHebrewDates.com</a> on these packages, which means he hits the bugs that only show up at scale. He maintains python-mergecal and django-icalendar, and is also a maintainer of dj-stripe."
   packages:
     - python-mergecal
@@ -46,11 +54,51 @@
 
 - name: Steve Piercy
   github: stevepiercy
+  pypi: stevepiercy
   linkedin:
   mastodon: https://fosstodon.org/@stevepiercy
   avatar: SP
+  role: maintainer
   bio: "Steve is the documentation lead for both this project and Plone, is improving iCalendar support in Plone's event content types, and maintains <a href=\"https://sphinxcontrib-httpdomain.readthedocs.io/en/stable/\" target=\"_blank\" rel=\"noopener\">sphinxcontrib-httpdomain</a>, used across the Python community for HTTP API documentation."
   packages:
     - icalendar
     - plone/documentation
     - sphinxcontrib-httpdomain
+
+- name: Johannes Raggam
+  github: thet
+  linkedin:
+  avatar: JR
+  role: contributor
+  bio: "Johannes maintained icalendar for over a decade. He continues to contribute."
+  packages:
+    - icalendar
+
+- name: Maurits van Rees
+  github: mauritsvanrees
+  pypi: maurits
+  linkedin:
+  avatar: MR
+  role: contributor
+  bio: "Maurits is the security liaison between the PCE and <a href=\"https://plone.org\" target=\"_blank\" rel=\"noopener\">Plone</a>. He is also the Plone release manager, and builds websites with Plone at <a href=\"https://py76.be/en\" target=\"_blank\" rel=\"noopener\">Py76</a>."
+  packages:
+    - icalendar
+
+- name: Jonas Eckert
+  github: angatha
+  linkedin:
+  avatar: JE
+  role: contributor
+  bio: "Jonas reviews pull requests for icalendar. He teaches programming courses, examines and grades student work, and built a framework to test and grade his students' Java submissions."
+  packages:
+    - icalendar
+
+- name: Mahima Verma
+  github: vermamahima57
+  linkedin:
+  avatar: MV
+  role: contributor
+  bio: "Mahima is a UI/UX designer. She designed the interface of <a href=\"https://icalendar-anonymizer.com/\" target=\"_blank\" rel=\"noopener\">icalendar-anonymizer</a> and is designing for <a href=\"https://open-web-calendar.quelltext.eu/\" target=\"_blank\" rel=\"noopener\">Open Web Calendar</a>."
+  packages:
+    - icalendar-anonymizer
+    - open-web-calendar

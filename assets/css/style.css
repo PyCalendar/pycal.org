@@ -688,6 +688,7 @@ code {
 
 .member-github,
 .member-linkedin,
+.member-pypi,
 .member-mastodon {
   font-size: 0.8rem;
   font-family: var(--font-mono);
@@ -697,14 +698,15 @@ code {
 
 .member-github:hover,
 .member-linkedin:hover,
+.member-pypi:hover,
 .member-mastodon:hover {
   color: var(--stone-900);
   text-decoration: none;
 }
 
 .img-inline {
-  width: 1.25em;
-  height: 1.25em;
+  width: 1.75em;
+  height: 1.75em;
   vertical-align: -0.25em;
   opacity: 0.45;
 }

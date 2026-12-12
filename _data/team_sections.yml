@@ -1,0 +1,10 @@
+- id: maintainers
+  role: maintainer
+  title: Maintainers
+  description: "The maintainers run the PCE and its packages, and are responsible for the data described in our privacy policy."
+
+- id: contributors
+  role: contributor
+  title: Contributors
+  description: "People who help the PCE with reviews, design, and more."
+  alt: true
