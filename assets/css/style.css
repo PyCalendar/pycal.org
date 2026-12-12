@@ -171,10 +171,6 @@ nav {
   text-decoration: none;
 }
 
-.nav-links a[aria-current="page"] {
-  text-decoration: underline;
-}
-
 /* Hamburger — hidden on desktop */
 
 .nav-toggle {
@@ -828,6 +824,12 @@ footer {
 .footer-col ul a:hover {
   color: var(--ink);
   text-decoration: none;
+}
+
+/* The link to the page you're on, in the nav and the footer. */
+.nav-links a[aria-current="page"],
+.footer-col ul a[aria-current="page"] {
+  text-decoration: underline;
 }
 
 .footer-bottom {

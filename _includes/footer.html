@@ -22,7 +22,8 @@
             {% if item.url contains "://" %}
             <li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.label }}</a></li>
             {% else %}
-            <li><a href="{{ item.url | relative_url }}">{{ item.label }}</a></li>
+            {% assign item_page = item.url | append: "/" %}
+            <li><a href="{{ item.url | relative_url }}"{% if page.url == item_page %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
             {% endif %}
           {% endfor %}
         </ul>
