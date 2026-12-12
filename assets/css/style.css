@@ -171,7 +171,7 @@ nav {
   text-decoration: none;
 }
 
-.nav-links li:has(a.active) {
+.nav-links a[aria-current="page"] {
   text-decoration: underline;
 }
 
@@ -941,7 +941,7 @@ footer {
   }
 
   .nav-links li a:hover,
-  .nav-links li a.active {
+  .nav-links li a[aria-current="page"] {
     color: var(--accent);
     background: var(--stone-50);
   }

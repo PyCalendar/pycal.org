@@ -6,9 +6,9 @@
       <span></span><span></span><span></span>
     </label>
     <ul class="nav-links">
-      <li><a href="{{ '/about' | relative_url }}" {% if page.url contains "/about" %}class="active" {% endif %}>About</a></li>
-      <li><a href="{{ '/software' | relative_url }}" {% if page.url contains "/software" %}class="active" {% endif %}>Software</a></li>
-      <li><a href="{{ '/team' | relative_url }}" {% if page.url contains "/team" %}class="active" {% endif %}>Team</a></li>
+      <li><a href="{{ '/about' | relative_url }}"{% if page.url contains "/about" %} aria-current="page"{% endif %}>About</a></li>
+      <li><a href="{{ '/software' | relative_url }}"{% if page.url contains "/software" %} aria-current="page"{% endif %}>Software</a></li>
+      <li><a href="{{ '/team' | relative_url }}"{% if page.url contains "/team" %} aria-current="page"{% endif %}>Team</a></li>
       <li><a href="https://github.com/pycalendar" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
   </div>
