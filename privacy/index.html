@@ -9,7 +9,7 @@ description: "PyCalendar's privacy policy for all sites under the pycal.org doma
   <div class="container">
     <div class="prose">
 
-      <p>Last updated: December 21, 2026</p>
+      <p>Last updated: December 29, 2026</p>
 
       <p>This policy explains what personal data we collect, why we collect it, who else receives it, how long we keep it, and what rights you have. In general, we collect the required minimum amount of data for the shortest duration to provide functional services.</p>
 
@@ -49,7 +49,7 @@ description: "PyCalendar's privacy policy for all sites under the pycal.org doma
       <p>We use your personal data only to run our chat rooms, to answer your emails, and for the reasons in <a href="#join-why">join.pycal.org and PyCal Gate</a>.</p>
       <p>Where the law requires a legal basis for using personal data, ours is:</p>
       <ul>
-        <li><strong>European Union, European Economic Area, and United Kingdom:</strong> under the <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener">General Data Protection Regulation (GDPR)</a> and the <a href="https://www.legislation.gov.uk/eur/2016/679/contents" target="_blank" rel="noopener">UK GDPR</a>, our legitimate interest (Article 6(1)(f)) in keeping our projects safe, in knowing that the people who contribute to them have agreed to our policies, in being able to show that they did, in running our chat rooms, and in answering your messages.</li>
+        <li><strong>European Union, European Economic Area, and United Kingdom:</strong> under the <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener">General Data Protection Regulation (GDPR)</a> and the <a href="https://www.legislation.gov.uk/eur/2016/679/contents" target="_blank" rel="noopener">UK GDPR</a>, our legitimate interest (Article 6(1)(f)) in keeping our projects safe, in knowing that the people who contribute to them have agreed to our policies, in being able to show that they did, in enforcing our <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a>, in running our chat rooms, and in answering your messages.</li>
         <li><strong>India:</strong> under the <a href="https://egazette.gov.in/WriteReadData/2023/248045.pdf" target="_blank" rel="noopener">Digital Personal Data Protection Act, 2023</a>, we use the data that you voluntarily give us on join.pycal.org, by email, or in our chat rooms, for the purposes described above (Section 7(a)). Information that you have made public on GitHub, such as your username and your issues, pull requests, and discussions, is outside the scope of the Act (Section 3(c)(ii)).</li>
       </ul>
       <p>You have the right to object to this use of your data. See <a href="#your-rights">Your rights</a>.</p>
@@ -62,7 +62,7 @@ description: "PyCalendar's privacy policy for all sites under the pycal.org doma
       <ul>
         <li><strong>Cloudflare</strong> hosts join.pycal.org. See the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a>.</li>
         <li><strong>Zoho</strong> provides our email service. See the <a href="https://www.zoho.com/privacy.html" target="_blank" rel="noopener">Zoho Privacy Policy</a>. Email sent to team@pycal.org is also forwarded to the personal mailboxes of some maintainers.</li>
-        <li><strong>GitHub</strong> hosts pycal.org and our repositories, and provides the sign-in for join.pycal.org. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub General Privacy Statement</a>.</li>
+        <li><strong>GitHub</strong> hosts pycal.org and our repositories, and provides the sign-in for join.pycal.org. If an account is suspended or banned, an owner may also block it from our repositories on GitHub. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub General Privacy Statement</a>.</li>
       </ul>
 
       {% include heading.html title="Transfers outside the European Union" %}
@@ -88,17 +88,22 @@ description: "PyCalendar's privacy policy for all sites under the pycal.org doma
       {% include heading.html title="What we collect" id="join-collect" level=3 %}
       <p>You sign in with your GitHub account. GitHub sends us your public profile, but we keep only your GitHub account's ID number. We revoke the temporary access that GitHub gives us as soon as we have read your ID.</p>
       <p>When you agree to our policies, we record which versions of the <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a> and the <a href="{{ '/ai-policy' | relative_url }}">AI policy</a> you agreed to, and when.</p>
-      <p>When someone opens or reopens an issue, pull request, or discussion in one of our repositories, PyCal Gate receives from GitHub the item's repository and number, and the GitHub username and ID number of the person who opened or reopened it. It checks whether that person has agreed to our policies or can make changes to the repository, records which item it checked, and, if it closes the item, keeps the author's username and ID until it has closed it. We receive this information from GitHub, not from you, whether or not you have used join.pycal.org.</p>
+      <p>When someone opens or reopens an issue, pull request, or discussion in one of our repositories, PyCal Gate receives from GitHub the item's repository and number, and the GitHub username and ID number of the person who opened or reopened it. It checks whether that person has agreed to our policies or can make changes to the repository, or is suspended or banned under our <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a>, records which item it checked, and, if it closes the item, keeps the author's username and ID until it has closed it. We receive this information from GitHub, not from you, whether or not you have used join.pycal.org.</p>
+      <p>The <a href="https://join.pycal.org/projects" target="_blank" rel="noopener">list of projects</a> shows in which repositories closed items may be reopened.
+      If PyCal Gate closes an item that you opened in one of them, and you ask for it to be reopened through the link in its comment, then join.pycal.org records which item it was, so that PyCal Gate can reopen it.</p>
+      <p>If our Community Moderators suspend or ban a GitHub account under our <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a>, join.pycal.org keeps a keyed fingerprint of the account's ID number, which only we can match to the account, together with the rule, the kind of decision, the dates, and a case reference.
+      What happened stays with the moderators, not on join.pycal.org.</p>
 
       {% include heading.html title="Why we use it" id="join-why" level=3 %}
       <ul>
         <li>to let people who have agreed to our policies open issues, pull requests, and discussions</li>
         <li>to protect our projects from spam, bots, and AI-generated contributions</li>
+        <li>to apply suspensions and bans decided under our <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a></li>
         <li>to keep a record of who agreed to which policies and of what PyCal Gate did, so that we can check our tools, correct mistakes, and show what happened in accordance with law</li>
       </ul>
 
       {% include heading.html title="Automated decisions" id="automated-decisions" level=3 %}
-      <p>PyCal Gate automatically takes action based on programmed logic, without a person reviewing each case. If you think it closed your issue, pull request, or discussion by mistake, contact us at <a href="mailto:team@pycal.org">team@pycal.org</a>.</p>
+      <p>PyCal Gate automatically takes action based on programmed logic, without a person reviewing each case. If you think it closed your issue, pull request, or discussion by mistake, contact us at <a href="mailto:team@pycal.org">team@pycal.org</a>. Suspensions and bans are decided by people. PyCal Gate only applies them.</p>
 
       {% include heading.html title="How long we keep it" id="join-keep" level=3 %}
       <ul>
@@ -107,8 +112,10 @@ description: "PyCalendar's privacy policy for all sites under the pycal.org doma
         <li><strong>Sign-in:</strong> your GitHub account's ID number, until you sign out, and for no longer than 9 hours.</li>
         <li><strong>PyCal Gate checks:</strong> which issues, pull requests, and discussions PyCal Gate checked and what it decided, for 90 days.</li>
         <li><strong>Closing an item:</strong> the author's GitHub username and ID, until the item is closed, which usually takes seconds. If closing keeps failing, for up to 16 days, or longer if a maintainer retries.</li>
+        <li><strong>Reopening an item:</strong> which item you asked PyCal Gate to reopen, until it is reopened, which usually takes less than an hour. If reopening keeps failing, for up to 16 days.</li>
+        <li><strong>Suspensions and bans:</strong> until the suspension ends or the ban is lifted, and until the 7 days to appeal have passed or an appeal is decided. Deleting your data doesn't end a suspension or ban.</li>
         <li><strong>PyCal Gate comments:</strong> which items PyCal Gate has commented on, permanently, so that it never comments on the same item twice.</li>
-        <li><strong>Activity record:</strong> a permanent record of what happened, such as a person agreeing to our policies or PyCal Gate closing an item. It refers to each person by a random code, and once we delete your data, we hold nothing that links that code to you.</li>
+        <li><strong>Activity record:</strong> a permanent record of what happened, such as a person agreeing to our policies, PyCal Gate closing an item, or an admin recording a decision under our <a href="{{ '/code-of-conduct' | relative_url }}">Code of Conduct</a>. It refers to each person by a random code, and once we delete your data, we hold nothing that links that code to you.</li>
       </ul>
       <p>Deleted data may remain in join.pycal.org's database backups for up to 7 days.</p>
 
@@ -117,7 +124,7 @@ description: "PyCalendar's privacy policy for all sites under the pycal.org doma
       <p>If you live in India and are under 18, a parent or guardian must agree to our policies on your behalf before you sign in. Your parent or guardian can ask us to delete your data at any time.</p>
 
       {% include heading.html title="If you do not provide personal data" id="join-no-data" level=3 %}
-      <p>You do not have to. Without agreeing to our policies, you can still read and comment in our repositories, but where PyCal Gate closes new items, you cannot open new issues, pull requests, or discussions. If you withdraw your agreement or delete your data, the same applies until you agree again.</p>
+      <p>You do not have to. Without agreeing to our policies, you can still read and comment in our repositories, but where PyCal Gate closes new items, you cannot open new issues, pull requests, or discussions. If you withdraw your agreement or delete your data, the same applies until you agree again. A suspended or banned account can't agree until the suspension or ban ends.</p>
 
       {% include heading.html title="Your rights" %}
       <p>You have the right to ask us to:</p>
